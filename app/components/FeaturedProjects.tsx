@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 import ProjectCard from "./ProjectCard";
 import { projects } from "../data/projects";
 
-const featuredIds = ["sunnah-lens", "evently", "llm-pipeline"];
+const featuredIds = ["sunnah-lens", "uakscribe", "evently"];
 const featured = featuredIds.map((id) => projects.find((p) => p.id === id)!);
 
 const FeaturedProjects = () => {

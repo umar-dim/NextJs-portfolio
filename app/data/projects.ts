@@ -14,6 +14,7 @@ import {
   BarChart3,
   Calendar,
   Brain,
+  Mic,
 } from "lucide-react";
 
 export interface Project {
@@ -60,6 +61,34 @@ export const projects: Project[] = [
       "Rendered Arabic text as first-class content with correct RTL layout and typography",
     ],
     icon: Search,
+  },
+  {
+    id: "uakscribe",
+    name: "UaK Scribe",
+    description:
+      "A free, fully local meeting transcription and summary app for macOS. Records live calls (including Zoom, Meet, and Teams participants), transcribes on-device with Whisper, and summarizes with Apple Intelligence, so nothing ever leaves the Mac.",
+    technologies: [
+      "Swift",
+      "SwiftUI",
+      "WhisperKit",
+      "Apple Foundation Models",
+      "ScreenCaptureKit",
+      "AVFoundation",
+      "On-device AI",
+    ],
+    githubLink: "https://github.com/umar-dim/UakScribe",
+    dateCompleted: "December 2026",
+    motivation:
+      "Built because meeting tools charge a monthly subscription and upload your conversations to their servers. I wanted transcripts and summaries that cost nothing and never leave my machine.",
+    learnings: [
+      "Ran Whisper large-v3-turbo on device with WhisperKit for live, streaming transcription that works fully offline after a one-time model download",
+      "Captured other call participants by mixing system audio from ScreenCaptureKit into the microphone stream",
+      "Generated overviews, key points, decisions, and action items with Apple's on-device Foundation Models, using chunked map-reduce summarization to fit 2+ hour meetings into a ~4K-token context window",
+      "Supported audio/video file transcription and imported TXT, VTT, and SRT transcripts from Zoom and Teams",
+      "Designed a SwiftUI interface modeled on Apple Notes with Liquid Glass, with searchable, editable, exportable meetings",
+      "Packaged the app as a versioned DMG with a one-step Xcode archive script",
+    ],
+    icon: Mic,
   },
   {
     id: "llm-pipeline",
